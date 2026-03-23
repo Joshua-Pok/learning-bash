@@ -172,8 +172,34 @@ we use >> to append the output of a command to a file
 ```Bash
 
 echo "hello" >> file.txt
+
+
+
 ```
 
 
+# Exit Codes
+Every command in bash returns a number when it finishes
 
+
+0 = success
+non zero = some failure
+
+
+**We use $? to get the exit status of the previous command**
+
+
+ls/home
+echo $? # should be 0
+
+
+
+we can manually exit scripts with 
+
+exit 0 
+exit 1
+
+
+# AND && OR ||
+standard
 
